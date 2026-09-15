@@ -1,5 +1,5 @@
 ---
-title: AI-Assisted Blog Post Pipeline
+title: AI-Assisted Blog Pipeline
 description: AI-first content pipeline from topic discovery & research to writing, fact-checking, humanizing, and publishing.
 order: 1
 tags:
