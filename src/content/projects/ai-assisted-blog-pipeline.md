@@ -8,9 +8,6 @@ tags:
   - Content Pipeline
   - AI Automation
 samples:
-  - title: "What Is a VPN Router? Setup, Uses & VPS Alternative"
-    url: https://cloudzy.com/blog/what-is-a-vpn-router/
-    image: https://cloudzy.com/blog/what-is-a-vpn-router/cover.webp
   - title: "Best Self-Hosted Slack Alternatives"
     url: https://cloudzy.com/blog/best-self-hosted-slack-alternatives/
     image: https://cloudzy.com/blog/best-self-hosted-slack-alternatives/cover.webp
