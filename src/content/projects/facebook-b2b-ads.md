@@ -9,12 +9,12 @@ tags:
   - Ronix Tools
 samples:
   - title: "One Brand"
-    url: https://nadiasfn.github.io/Nadiasfn/facebook-ads/one-brand.jpg
-    image: https://nadiasfn.github.io/Nadiasfn/facebook-ads/one-brand.jpg
+    url: https://nadiasfn.cv/facebook-ads/one-brand.jpg
+    image: https://nadiasfn.cv/facebook-ads/one-brand.jpg
   - title: "Limitless Tools"
-    url: https://nadiasfn.github.io/Nadiasfn/facebook-ads/limitless-tools.jpg
-    image: https://nadiasfn.github.io/Nadiasfn/facebook-ads/limitless-tools.jpg
+    url: https://nadiasfn.cv/facebook-ads/limitless-tools.jpg
+    image: https://nadiasfn.cv/facebook-ads/limitless-tools.jpg
   - title: "All in Bulk"
-    url: https://nadiasfn.github.io/Nadiasfn/facebook-ads/all-in-bulk.jpg
-    image: https://nadiasfn.github.io/Nadiasfn/facebook-ads/all-in-bulk.jpg
+    url: https://nadiasfn.cv/facebook-ads/all-in-bulk.jpg
+    image: https://nadiasfn.cv/facebook-ads/all-in-bulk.jpg
 ---
